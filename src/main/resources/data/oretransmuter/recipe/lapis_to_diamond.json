@@ -1,0 +1,9 @@
+{
+  "type": "oretransmuter:transmuting",
+  "ingredient": "minecraft:lapis_lazuli",
+  "result": {
+    "id": "minecraft:diamond"
+  },
+  "energy_cost": 12800,
+  "processing_time": 220
+}

@@ -1,0 +1,9 @@
+{
+  "type": "oretransmuter:transmuting",
+  "ingredient": "minecraft:coal",
+  "result": {
+    "id": "minecraft:emerald"
+  },
+  "energy_cost": 819200,
+  "processing_time": 400
+}

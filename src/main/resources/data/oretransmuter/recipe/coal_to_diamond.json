@@ -1,0 +1,9 @@
+{
+  "type": "oretransmuter:transmuting",
+  "ingredient": "minecraft:coal",
+  "result": {
+    "id": "minecraft:diamond"
+  },
+  "energy_cost": 819200,
+  "processing_time": 400
+}

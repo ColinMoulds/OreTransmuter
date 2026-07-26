@@ -1,0 +1,9 @@
+{
+  "type": "oretransmuter:transmuting",
+  "ingredient": "minecraft:redstone",
+  "result": {
+    "id": "minecraft:raw_iron"
+  },
+  "energy_cost": 800,
+  "processing_time": 100
+}

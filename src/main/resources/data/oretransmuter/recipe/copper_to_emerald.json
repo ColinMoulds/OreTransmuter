@@ -1,0 +1,9 @@
+{
+  "type": "oretransmuter:transmuting",
+  "ingredient": "minecraft:raw_copper",
+  "result": {
+    "id": "minecraft:emerald"
+  },
+  "energy_cost": 204800,
+  "processing_time": 340
+}

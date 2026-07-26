@@ -1,0 +1,24 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "oretransmuter"
+version = "${version}"
+displayName = "Ore Transmuter"
+description = '''Convert ores from one type to another by spending FE (Forge Energy) in a powered machine block. Recipes are fully data-driven, so packs and other mods can add or rebalance conversions.'''
+authors = "Colin"
+
+[[dependencies.oretransmuter]]
+    modId = "neoforge"
+    type = "required"
+    versionRange = "${neoforge_version_range}"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.oretransmuter]]
+    modId = "minecraft"
+    type = "required"
+    versionRange = "[${minecraft_version},)"
+    ordering = "NONE"
+    side = "BOTH"

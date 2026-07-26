@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "oretransmuter:block/ore_transmuter_top",
+    "bottom": "oretransmuter:block/ore_transmuter_top",
+    "front": "oretransmuter:block/ore_transmuter_front",
+    "side": "oretransmuter:block/ore_transmuter_side"
+  }
+}

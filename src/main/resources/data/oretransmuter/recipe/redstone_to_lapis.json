@@ -1,0 +1,9 @@
+{
+  "type": "oretransmuter:transmuting",
+  "ingredient": "minecraft:redstone",
+  "result": {
+    "id": "minecraft:lapis_lazuli"
+  },
+  "energy_cost": 3200,
+  "processing_time": 160
+}

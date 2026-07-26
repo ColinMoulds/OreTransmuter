@@ -1,0 +1,9 @@
+{
+  "type": "oretransmuter:transmuting",
+  "ingredient": "minecraft:redstone",
+  "result": {
+    "id": "minecraft:diamond"
+  },
+  "energy_cost": 51200,
+  "processing_time": 280
+}

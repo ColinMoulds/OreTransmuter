@@ -1,0 +1,9 @@
+{
+  "type": "oretransmuter:transmuting",
+  "ingredient": "minecraft:raw_iron",
+  "result": {
+    "id": "minecraft:coal"
+  },
+  "energy_cost": 800,
+  "processing_time": 100
+}

@@ -1,0 +1,9 @@
+{
+  "type": "oretransmuter:transmuting",
+  "ingredient": "minecraft:coal",
+  "result": {
+    "id": "minecraft:lapis_lazuli"
+  },
+  "energy_cost": 51200,
+  "processing_time": 280
+}

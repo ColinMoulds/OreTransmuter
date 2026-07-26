@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,lit=false": { "model": "oretransmuter:block/ore_transmuter" },
+    "facing=south,lit=false": { "model": "oretransmuter:block/ore_transmuter", "y": 180 },
+    "facing=east,lit=false": { "model": "oretransmuter:block/ore_transmuter", "y": 90 },
+    "facing=west,lit=false": { "model": "oretransmuter:block/ore_transmuter", "y": 270 },
+    "facing=north,lit=true": { "model": "oretransmuter:block/ore_transmuter_lit" },
+    "facing=south,lit=true": { "model": "oretransmuter:block/ore_transmuter_lit", "y": 180 },
+    "facing=east,lit=true": { "model": "oretransmuter:block/ore_transmuter_lit", "y": 90 },
+    "facing=west,lit=true": { "model": "oretransmuter:block/ore_transmuter_lit", "y": 270 }
+  }
+}
