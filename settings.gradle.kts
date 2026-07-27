@@ -13,6 +13,12 @@ plugins {
 @Suppress("UnstableApiUsage")
 dependencyResolutionManagement {
     repositoriesMode = RepositoriesMode.PREFER_SETTINGS
+
+    repositories {
+        maven("https://maven.blamejared.com") {
+            name = "BlameJared"
+        }
+    }
 }
 
 rootProject.name = "oretransmuter"

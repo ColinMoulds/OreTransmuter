@@ -2,5 +2,7 @@
   "block.oretransmuter.ore_transmuter": "Ore Transmuter",
   "item.oretransmuter.ore_transmuter": "Ore Transmuter",
   "itemGroup.oretransmuter": "Ore Transmuter",
-  "gui.oretransmuter.energy": "%s / %s FE"
+  "gui.oretransmuter.energy": "%s / %s FE",
+  "category.oretransmuter.transmuting": "Ore Transmuting",
+  "category.oretransmuter.energy_cost": "%s FE"
 }

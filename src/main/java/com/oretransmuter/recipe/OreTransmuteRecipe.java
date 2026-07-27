@@ -7,6 +7,7 @@ import com.oretransmuter.registry.ModRecipes;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.codec.ByteBufCodecs;
 import net.minecraft.network.codec.StreamCodec;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.ItemStackTemplate;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.crafting.Recipe;
@@ -54,6 +55,10 @@ public class OreTransmuteRecipe extends SingleItemRecipe {
 
     public int energyPerTick() {
         return Math.max(1, energyCost / Math.max(1, processingTime));
+    }
+
+    public ItemStack getResultItem() {
+        return result().create();
     }
 
     @Override

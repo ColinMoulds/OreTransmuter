@@ -22,3 +22,10 @@ authors = "Colin"
     versionRange = "[${minecraft_version},)"
     ordering = "NONE"
     side = "BOTH"
+
+[[dependencies.oretransmuter]]
+    modId = "jei"
+    type = "optional"
+    versionRange = "[${jei_version},)"
+    ordering = "AFTER"
+    side = "CLIENT"
