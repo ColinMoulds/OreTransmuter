@@ -1,6 +1,6 @@
 {
   "type": "oretransmuter:transmuting",
-  "ingredient": "minecraft:diamond",
+  "ingredient": "#c:gems/diamond",
   "result": {
     "id": "minecraft:emerald"
   },

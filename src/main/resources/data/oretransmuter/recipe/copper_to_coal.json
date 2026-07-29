@@ -1,6 +1,6 @@
 {
   "type": "oretransmuter:transmuting",
-  "ingredient": "minecraft:raw_copper",
+  "ingredient": "#c:raw_materials/copper",
   "result": {
     "id": "minecraft:coal"
   },

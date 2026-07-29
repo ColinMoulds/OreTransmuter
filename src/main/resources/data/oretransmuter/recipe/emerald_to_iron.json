@@ -1,6 +1,6 @@
 {
   "type": "oretransmuter:transmuting",
-  "ingredient": "minecraft:emerald",
+  "ingredient": "#c:gems/emerald",
   "result": {
     "id": "minecraft:raw_iron"
   },

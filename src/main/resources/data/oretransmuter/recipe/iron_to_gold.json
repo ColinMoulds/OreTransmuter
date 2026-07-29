@@ -1,6 +1,6 @@
 {
   "type": "oretransmuter:transmuting",
-  "ingredient": "minecraft:raw_iron",
+  "ingredient": "#c:raw_materials/iron",
   "result": {
     "id": "minecraft:raw_gold"
   },

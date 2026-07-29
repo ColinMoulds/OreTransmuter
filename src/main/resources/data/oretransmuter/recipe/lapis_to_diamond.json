@@ -1,6 +1,6 @@
 {
   "type": "oretransmuter:transmuting",
-  "ingredient": "minecraft:lapis_lazuli",
+  "ingredient": "#c:gems/lapis",
   "result": {
     "id": "minecraft:diamond"
   },

@@ -1,6 +1,6 @@
 {
   "type": "oretransmuter:transmuting",
-  "ingredient": "minecraft:redstone",
+  "ingredient": "#c:dusts/redstone",
   "result": {
     "id": "minecraft:coal"
   },
