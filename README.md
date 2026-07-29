@@ -2,8 +2,6 @@
 
 Ore Transmuter is a NeoForge mod for Minecraft 26.1.2 that adds a single machine block for converting raw ores into other ores using Forge Energy. The system is designed to feel familiar to furnace users while offering a more flexible, configurable progression mechanic.
 
-![Ore Transmuter](img/icon.png)
-
 > Turn ore conversion into a simple, energy-driven process that fits naturally into any tech-forward setup.
 
 ## Table of Contents
