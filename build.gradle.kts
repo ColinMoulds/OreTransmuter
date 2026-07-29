@@ -5,7 +5,7 @@ plugins {
 val modId = "oretransmuter"
 
 base.archivesName = modId
-version = "1.0.0"
+version = "0.2.0"
 group = "com.oretransmuter"
 
 java {
