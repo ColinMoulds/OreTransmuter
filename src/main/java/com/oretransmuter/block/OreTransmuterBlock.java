@@ -5,6 +5,10 @@ import com.oretransmuter.block.entity.OreTransmuterBlockEntity;
 import com.oretransmuter.registry.ModBlockEntities;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.core.particles.ParticleTypes;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.util.RandomSource;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.context.BlockPlaceContext;
@@ -84,5 +88,25 @@ public class OreTransmuterBlock extends BaseEntityBlock {
     @Override
     public boolean isPathfindable(BlockState state, PathComputationType pathComputationType) {
         return false;
+    }
+
+    @Override
+    public void animateTick(BlockState state, Level level, BlockPos pos, RandomSource random) {
+        if (!state.getValue(LIT)) {
+            return;
+        }
+
+        double x = pos.getX() + 0.5;
+        double y = pos.getY() + 0.5;
+        double z = pos.getZ() + 0.5;
+
+        if (random.nextDouble() < 0.1) {
+            level.playLocalSound(x, y, z, SoundEvents.RESPAWN_ANCHOR_AMBIENT, SoundSource.BLOCKS, 0.3F, 1.0F, false);
+        }
+
+        Direction direction = state.getValue(FACING);
+        double dx = x + direction.getStepX() * 0.52;
+        double dz = z + direction.getStepZ() * 0.52;
+        level.addParticle(ParticleTypes.SMOKE, dx, y, dz, 0.0, 0.0, 0.0);
     }
 }

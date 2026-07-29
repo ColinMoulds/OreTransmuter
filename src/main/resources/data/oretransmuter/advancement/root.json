@@ -1,0 +1,33 @@
+{
+  "criteria": {
+    "has_ore": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#oretransmuter:transmutable"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "minecraft:gui/advancements/backgrounds/stone",
+    "description": {
+      "translate": "advancements.oretransmuter.root.description"
+    },
+    "icon": {
+      "id": "minecraft:raw_iron"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.oretransmuter.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_ore"
+    ]
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "values": [
+    "#minecraft:coals",
+    "#c:raw_materials/copper",
+    "#c:raw_materials/iron",
+    "#c:raw_materials/gold",
+    "#c:gems/lapis",
+    "#c:gems/diamond",
+    "#c:gems/emerald",
+    "#c:dusts/redstone"
+  ]
+}

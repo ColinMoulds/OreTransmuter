@@ -1,0 +1,31 @@
+{
+  "parent": "oretransmuter:root",
+  "criteria": {
+    "has_transmuter": {
+      "conditions": {
+        "items": [
+          {
+            "items": "oretransmuter:ore_transmuter"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.oretransmuter.craft_transmuter.description"
+    },
+    "icon": {
+      "id": "oretransmuter:ore_transmuter"
+    },
+    "title": {
+      "translate": "advancements.oretransmuter.craft_transmuter.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_transmuter"
+    ]
+  ]
+}

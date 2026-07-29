@@ -1,8 +1,13 @@
 {
   "block.oretransmuter.ore_transmuter": "Ore Transmuter",
   "item.oretransmuter.ore_transmuter": "Ore Transmuter",
+  "item.oretransmuter.ore_transmuter.tooltip": "Converts ores into other ore types using FE",
   "itemGroup.oretransmuter": "Ore Transmuter",
   "gui.oretransmuter.energy": "%s / %s FE",
   "category.oretransmuter.transmuting": "Ore Transmuting",
-  "category.oretransmuter.energy_cost": "%s FE"
+  "category.oretransmuter.energy_cost": "%s FE",
+  "advancements.oretransmuter.root.title": "Ore Transmuter",
+  "advancements.oretransmuter.root.description": "Get an ore that can be transmuted",
+  "advancements.oretransmuter.craft_transmuter.title": "Alchemist's Workshop",
+  "advancements.oretransmuter.craft_transmuter.description": "Craft an Ore Transmuter"
 }
