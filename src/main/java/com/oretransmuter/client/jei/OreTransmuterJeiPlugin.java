@@ -1,6 +1,7 @@
 package com.oretransmuter.client.jei;
 
 import com.oretransmuter.OreTransmuter;
+import com.oretransmuter.client.ClientRecipeCache;
 import com.oretransmuter.recipe.OreTransmuteRecipe;
 import com.oretransmuter.registry.ModItems;
 import com.oretransmuter.registry.ModRecipes;
@@ -10,11 +11,8 @@ import mezz.jei.api.recipe.types.IRecipeHolderType;
 import mezz.jei.api.registration.IRecipeCatalystRegistration;
 import mezz.jei.api.registration.IRecipeCategoryRegistration;
 import mezz.jei.api.registration.IRecipeRegistration;
-import net.minecraft.client.Minecraft;
 import net.minecraft.resources.Identifier;
-import net.minecraft.world.item.crafting.RecipeHolder;
 
-import java.util.List;
 import java.util.function.Supplier;
 
 @JeiPlugin
@@ -37,14 +35,7 @@ public class OreTransmuterJeiPlugin implements IModPlugin {
 
     @Override
     public void registerRecipes(IRecipeRegistration registration) {
-        var integratedServer = Minecraft.getInstance().getSingleplayerServer();
-        if (integratedServer == null) {
-            return;
-        }
-
-        List<RecipeHolder<OreTransmuteRecipe>> recipes =
-                List.copyOf(integratedServer.getRecipeManager().recipeMap().byType(ModRecipes.TRANSMUTING_TYPE.get()));
-        registration.addRecipes(RECIPE_TYPE.get(), recipes);
+        registration.addRecipes(RECIPE_TYPE.get(), ClientRecipeCache.getRecipes());
     }
 
     @Override
