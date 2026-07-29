@@ -1,31 +1,72 @@
 # Ore Transmuter
 
-A NeoForge mod for Minecraft 26.1.2 that adds a single machine block: the **Ore Transmuter**, which converts one type of raw ore into another at the cost of FE (Forge Energy).
+Ore Transmuter is a NeoForge mod for Minecraft 26.1.2 that adds a single machine block for converting raw ores into other ores using Forge Energy. The system is designed to feel familiar to furnace users while offering a more flexible, configurable progression mechanic.
 
 ![Ore Transmuter](img/icon.png)
 
-## What it does
+> Turn ore conversion into a simple, energy-driven process that fits naturally into any tech-forward setup.
 
-Feed the machine an ore item and power it with FE, and it slowly converts the input into a different ore, consuming energy over time like a furnace consumes fuel. Converting to a more common ore is cheap; converting to a rarer one costs sharply more energy per tier of rarity.
+## Table of Contents
 
-Runs on standard FE, so it charges from any FE-compatible power mod — Mekanism cables, Applied Energistics 2's Energy Acceptor, or anything else that speaks Forge Energy — with no hard dependency on either.
+- [Overview](#overview)
+- [Features](#features)
+- [Crafting](#crafting)
+- [Requirements](#requirements)
+- [Building](#building)
+- [Contributing](#contributing)
+- [Links](#links)
+- [License](#license)
 
-All conversions are data-driven recipes (`data/oretransmuter/recipe/*.json`), so packs and other mods can add or rebalance conversions without touching code. Ships with 56 default recipes covering all pairwise conversions between coal, copper, iron, redstone, lapis, gold, diamond, and emerald.
+## Overview
+
+Feed the machine an ore item and power it with FE, and it will gradually convert the input into a different ore over time. Converting to a more common ore is relatively inexpensive, while conversions to rarer materials cost significantly more energy.
+
+The machine uses standard Forge Energy, so it can be powered by any FE-compatible system, including Mekanism, Applied Energistics 2, or other energy conduits. There is no hard dependency on a specific power mod.
+
+## Features
+
+- **Energy-driven ore conversion** — converts one ore into another over time using FE.
+- **Configurable recipes** — conversions are data-driven through JSON recipes, making them easy to expand or rebalance.
+- **Built-in recipe set** — ships with 56 default recipes covering pairwise conversions between coal, copper, iron, redstone, lapis, gold, diamond, and emerald.
+- **No hard power dependency** — works with any FE-compatible power network.
 
 ## Crafting
 
-```
+```text
 I C I
 R F R
 I C I
 ```
 
-`I` = Iron Ingot, `C` = Copper Ingot, `R` = Redstone, `F` = Furnace
+- `I` = Iron Ingot
+- `C` = Copper Ingot
+- `R` = Redstone
+- `F` = Furnace
+
+## Requirements
+
+| Component | Version |
+|---|---|
+| Minecraft | 26.1.2 |
+| NeoForge | 26.1.2.87 |
+| Java | 25 |
 
 ## Building
 
-```
+Run the following from the project root:
+
+```bash
 ./gradlew build
 ```
 
-Requires Java 25 and Minecraft 26.1.2 / NeoForge 26.1.2.87.
+## Contributing
+
+Contributions are welcome. If you want to add recipes or adjust balance, keep changes focused and make sure behavior remains easy to understand.
+
+## Links
+
+- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ore-transmuter)
+
+## License
+
+Ore Transmuter is licensed under the project license included in this repository.
